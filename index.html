@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Nilson Bezerra | Veterinário Móvel 24h em São Luís/MA</title>
+<meta name="description" content="Agromund: atendimento veterinário móvel 24h em São Luís/MA. Consulta, vacinação, exames e atestado de saúde para o seu pet, onde você estiver.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06150d;--bg2:#0a2013;--card:#0d2718;--line:rgba(74,222,128,.28);--accent:#22c55e;--accent2:#4ade80;--text:#f2fbf4;--muted:#b9d8c2}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--text);overflow-x:clip;line-height:1.6}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto;min-width:0}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.12}
+h2{font-size:clamp(30px,6vw,46px)}
+h2 em,h1 em{color:var(--accent2);font-style:italic}
+.label{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:800;color:var(--accent2);margin-bottom:14px}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--accent);color:#04150a;font-weight:800;font-size:16px;padding:15px 26px;border-radius:999px;white-space:nowrap;border:1px solid var(--accent)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(6,21,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;min-width:0}
+.brand{min-width:0}
+.brand b{font-family:'Fraunces',serif;font-size:19px;display:block;line-height:1.15;white-space:nowrap}
+.brand span{font-size:11.5px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+.hbar .btn{padding:10px 18px;font-size:14px}
+.hero{padding:56px 0 64px;background:radial-gradient(720px 460px at 85% 0%,rgba(34,197,94,.24),transparent 65%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:44px;align-items:center}
+.seal{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:700;color:var(--accent2);margin-bottom:22px}
+.seal i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+h1{font-size:clamp(38px,7.4vw,64px)}
+.hero p.lead{color:var(--muted);font-size:17.5px;margin:20px 0 28px;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.pet-panel{border:1px solid var(--line);border-radius:999px 999px 22px 22px;overflow:hidden;background:linear-gradient(180deg,#14532d,#0a2013);padding:34px 26px 28px;text-align:center;position:relative}
+.pet-panel .paws{position:absolute;inset:0;width:100%;height:100%;opacity:.14;color:#bbf7d0}
+.pet-panel .pets{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;color:#dcfce7}
+.pet-panel .pets svg{width:46%;height:auto}
+.pet-panel .badge{position:relative;margin-top:18px;display:inline-block;background:rgba(6,21,13,.72);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:800;font-size:14px;color:var(--accent2)}
+.pet-panel p{position:relative;color:var(--muted);font-size:14.5px;margin-top:14px}
+.faixa{border-block:1px solid var(--line);background:var(--bg2);padding:26px 0}
+.faixa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.faixa-item{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.faixa-item .ic,.card .ic{width:42px;height:42px;flex:none;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent2)}
+.faixa-item svg,.card svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.faixa-item b{display:block;font-size:15px;line-height:1.3}
+.faixa-item span{font-size:13px;color:var(--muted);line-height:1.4;display:block}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;min-width:0}
+.card h3{font-size:21px;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:14.5px}
+.card a.consultar{display:inline-block;margin-top:16px;color:var(--accent2);font-weight:800;font-size:14px}
+.urgencia{background:linear-gradient(135deg,#14532d,#0d2718);border-block:1px solid var(--line);text-align:center}
+.urgencia p{color:var(--muted);max-width:36em;margin:16px auto 26px}
+.sobre-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:center}
+.sobre-panel{border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,#14532d,#0a2013);padding:36px 28px;text-align:center;color:#dcfce7}
+.sobre-panel svg{width:120px;height:auto;margin-inline:auto;display:block}
+.sobre-panel b{font-family:'Fraunces',serif;font-size:26px;display:block;margin-top:14px;color:var(--text)}
+.sobre-panel span{color:var(--muted);font-size:14px}
+.sobre p{color:var(--muted);margin:18px 0}
+.checks{list-style:none;margin:0 0 28px;display:grid;gap:11px}
+.checks li{display:flex;gap:11px;align-items:flex-start;font-weight:600;font-size:15px}
+.checks svg{width:20px;height:20px;flex:none;color:var(--accent2);fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
+.passo{border-top:2px solid var(--accent);padding-top:18px;min-width:0}
+.passo b{font-family:'Fraunces',serif;font-size:30px;color:var(--accent2);display:block}
+.passo h3{font-size:19px;margin:6px 0}
+.passo p{color:var(--muted);font-size:14.5px}
+.faq{max-width:760px;margin:36px auto 0}
+details{border-bottom:1px solid var(--line);padding:18px 2px}
+summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent2);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px;font-size:15px}
+.contato{background:var(--bg2);border-block:1px solid var(--line);text-align:center}
+.contato p{color:var(--muted);margin:16px auto 26px;max-width:34em}
+.contato .info{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;margin-top:28px;font-size:15px}
+.contato .info b{color:var(--accent2)}
+.cta-final{text-align:center}
+.cta-final p{color:var(--muted);margin:16px auto 26px;max-width:32em}
+footer{border-top:1px solid var(--line);padding:44px 0 110px;color:var(--muted);font-size:14px}
+.foot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+footer b{color:var(--text);font-family:'Fraunces',serif;font-size:18px;display:block;margin-bottom:8px}
+footer a{display:block;padding:3px 0}
+.float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.float svg{width:30px;height:30px;fill:#fff}
+@media(max-width:820px){.hero-grid,.sobre-grid{grid-template-columns:minmax(0,1fr)}.pet-panel{max-width:400px;margin-inline:auto;width:100%}.cards{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}.foot-grid{grid-template-columns:minmax(0,1fr)}section{padding:54px 0}.hero{padding:40px 0 50px}}
+@media(max-width:560px){.faixa-grid{grid-template-columns:minmax(0,1fr);gap:16px}.brand b{font-size:16.5px}.brand span{font-size:10.5px}.hbar .btn{padding:9px 14px;font-size:13px}.hero-cta .btn{flex:1 1 auto;padding-inline:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap hbar">
+<div class="brand"><b>Dr. Nilson Bezerra</b><span>Agromund · CRMV-MA 2769</span></div>
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20veterin%C3%A1rio%20para%20meu%20pet.">WhatsApp</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="seal"><i></i> Veterinário móvel 24h · São Luís/MA</span>
+<h1>Sempre aqui para o seu <em>pet</em></h1>
+<p class="lead">Atendimento veterinário móvel em qualquer local de São Luís, a qualquer hora: consulta, vacinação, exames e atestado de saúde, sem você precisar sair de casa.</p>
+<div class="hero-cta">
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20veterin%C3%A1rio%20para%20meu%20pet.">Chamar no WhatsApp</a>
+<a class="btn ghost" href="#atendimentos">Conheça os atendimentos</a>
+</div></div>
+<div class="pet-panel" aria-hidden="true">
+<svg class="paws" viewBox="0 0 400 400" preserveAspectRatio="none"><g fill="currentColor"><ellipse cx="50" cy="60" rx="14" ry="18"/><ellipse cx="26" cy="38" rx="7" ry="10"/><ellipse cx="50" cy="30" rx="7" ry="10"/><ellipse cx="74" cy="38" rx="7" ry="10"/><ellipse cx="340" cy="120" rx="14" ry="18"/><ellipse cx="316" cy="98" rx="7" ry="10"/><ellipse cx="340" cy="90" rx="7" ry="10"/><ellipse cx="364" cy="98" rx="7" ry="10"/><ellipse cx="80" cy="320" rx="14" ry="18"/><ellipse cx="56" cy="298" rx="7" ry="10"/><ellipse cx="80" cy="290" rx="7" ry="10"/><ellipse cx="104" cy="298" rx="7" ry="10"/><ellipse cx="330" cy="330" rx="14" ry="18"/><ellipse cx="306" cy="308" rx="7" ry="10"/><ellipse cx="330" cy="300" rx="7" ry="10"/><ellipse cx="354" cy="308" rx="7" ry="10"/></g></svg>
+<div class="pets">
+<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34c-8-12-20-8-18 4 1 9 8 16 16 18"/><path d="M92 34c8-12 20-8 18 4-1 9-8 16-16 18"/><ellipse cx="60" cy="62" rx="34" ry="32"/><circle cx="47" cy="56" r="3.5" fill="currentColor"/><circle cx="73" cy="56" r="3.5" fill="currentColor"/><ellipse cx="60" cy="70" rx="8" ry="6"/><path d="M60 76v6M60 82c-3 5-10 5-13 1M60 82c3 5 10 5 13 1"/></svg>
+<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M34 44 28 18l24 14M86 44l6-26-24 14"/><ellipse cx="60" cy="66" rx="32" ry="29"/><circle cx="48" cy="62" r="3.5" fill="currentColor"/><circle cx="72" cy="62" r="3.5" fill="currentColor"/><path d="M56 74h8l-4 5Z"/><path d="M22 70H8M24 80l-13 5M98 70h14M96 80l13 5"/></svg>
+</div>
+<span class="badge">Agromund · disponível 24h</span>
+<p>Cão ou gato, o cuidado vai até onde o seu pet estiver.</p>
+</div>
+</div></div>
+
+<div class="faixa"><div class="wrap faixa-grid">
+<div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Consulta 24h</b><span>Segunda a domingo e feriados</span></div></div>
+<div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>Veterinário móvel</b><span>Atendimento em qualquer local de São Luís</span></div></div>
+<div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="8" r="2.4"/><circle cx="12" cy="5.5" r="2.4"/><circle cx="18" cy="8" r="2.4"/><path d="M12 11c3.4 0 6.5 2.9 6.5 6 0 2-1.6 3.2-3.6 3.2-1 0-1.8-.4-2.9-.4s-1.9.4-2.9.4C7.1 20.2 5.5 19 5.5 17c0-3.1 3.1-6 6.5-6Z"/></svg></span><div><b>Cuidar do seu pet</b><span>É a prioridade da Agromund</span></div></div>
+</div></div>
+
+<section id="atendimentos"><div class="wrap">
+<p class="label">Atendimentos</p>
+<h2>Cuidado completo para o seu <em>pet</em></h2>
+<div class="cards">
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 3v5a4 4 0 0 0 8 0V3"/><path d="M9 12v3a5 5 0 0 0 10 0v-1"/><circle cx="19" cy="11" r="2"/></svg></span><h3>Consulta 24h</h3><p>Consulta veterinária a qualquer hora, de segunda a domingo e feriados.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20agendar%20uma%20consulta%20para%20meu%20pet.">Consultar caso →</a></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="m14 4 6 6"/><path d="m12 6 6 6-7 7H5v-6Z"/><path d="m5 19-2 2"/></svg></span><h3>Vacinação</h3><p>Vacinação do seu pet com acompanhamento do médico veterinário.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20saber%20sobre%20vacina%C3%A7%C3%A3o%20para%20meu%20pet.">Consultar caso →</a></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/></svg></span><h3>Exames</h3><p>Exames laboratoriais e de imagem para investigar a saúde do seu pet.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20saber%20sobre%20exames%20para%20meu%20pet.">Consultar caso →</a></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6Z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Atestado de saúde</h3><p>Atestado de saúde do seu pet, emitido após avaliação.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20um%20atestado%20de%20sa%C3%BAde%20para%20meu%20pet.">Consultar caso →</a></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 16v-5l2-5h9l4 5h3v5"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M9 18h6"/></svg></span><h3>Veterinário móvel</h3><p>Atendimento imediato em qualquer local de São Luís, onde o seu pet estiver.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20m%C3%B3vel%20para%20meu%20pet.">Consultar caso →</a></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg></span><h3>Emergência</h3><p>Precisando de atendimento para o seu pet? Chama no WhatsApp a qualquer hora.</p><a class="consultar" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20%C3%89%20urgente%2C%20meu%20pet%20precisa%20de%20atendimento.">Consultar caso →</a></div>
+</div></div></section>
+
+<section class="urgencia"><div class="wrap">
+<p class="label">Urgência e emergência</p>
+<h2>Seu pet passou mal? <em>Chama agora</em></h2>
+<p>A Agromund está disponível 24h, de segunda a domingo e feriados. Manda mensagem no WhatsApp contando o que aconteceu.</p>
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20%C3%89%20urgente%2C%20meu%20pet%20precisa%20de%20atendimento.">Chamar agora no WhatsApp</a>
+</div></section>
+
+<section class="sobre" id="sobre"><div class="wrap sobre-grid">
+<div class="sobre-panel">
+<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="11"/><circle cx="60" cy="28" r="11"/><circle cx="88" cy="38" r="11"/><path d="M60 54c19 0 36 16 36 33 0 11-9 18-20 18-6 0-10-2-16-2s-10 2-16 2c-11 0-20-7-20-18 0-17 17-33 36-33Z"/></svg>
+<b>Agromund</b>
+<span>Atendimento veterinário · Dr. Nilson Bezerra · CRMV-MA 2769</span>
+</div>
+<div>
+<p class="label">Sobre</p>
+<h2>Cuidar do seu pet é a nossa <em>prioridade</em></h2>
+<p>O Dr. Nilson Bezerra é médico veterinário em São Luís e atende de forma móvel pela Agromund, levando consulta, vacinação, exames e atestado de saúde até onde o seu pet estiver.</p>
+<ul class="checks">
+<li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Disponível 24h, todos os dias e feriados</li>
+<li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Atendimento em qualquer local de São Luís</li>
+<li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Registro no CRMV-MA 2769</li>
+</ul>
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20agendar%20um%20atendimento%20para%20meu%20pet.">Agendar atendimento</a>
+</div></div></section>
+
+<section><div class="wrap">
+<p class="label">Como funciona</p>
+<h2>Simples, do primeiro contato à <em>visita</em></h2>
+<div class="passos">
+<div class="passo"><b>1</b><h3>Chama no WhatsApp</h3><p>Conta o que o seu pet precisa e onde você está em São Luís.</p></div>
+<div class="passo"><b>2</b><h3>Combina o atendimento</h3><p>Vocês combinam o atendimento móvel, a qualquer hora do dia ou da noite.</p></div>
+<div class="passo"><b>3</b><h3>Seu pet é atendido</h3><p>Consulta, vacinação, exame ou atestado, sem o estresse do deslocamento.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<p class="label" style="text-align:center">Perguntas frequentes</p>
+<h2 style="text-align:center">Antes de <em>chamar</em></h2>
+<div class="faq">
+<details><summary>Você atende de madrugada?</summary><p>Sim. A Agromund está disponível 24h, de segunda a domingo e feriados. Chama no WhatsApp a qualquer hora.</p></details>
+<details><summary>Onde você atende?</summary><p>O atendimento é móvel, em qualquer local de São Luís. Manda sua localização pelo WhatsApp.</p></details>
+<details><summary>Você faz vacinação e exames?</summary><p>Sim, vacinação e exames fazem parte dos atendimentos, junto com consulta e atestado de saúde.</p></details>
+<details><summary>Como chamo em uma emergência?</summary><p>Manda mensagem no WhatsApp (98) 99614-9533 contando o que aconteceu com o seu pet.</p></details>
+</div></div></section>
+
+<section class="contato" id="contato"><div class="wrap">
+<p class="label">Contato</p>
+<h2>Seu pet em boas mãos, <em>sempre que precisar</em></h2>
+<p>Atendimento veterinário móvel 24h em São Luís/MA, pela Agromund.</p>
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20veterin%C3%A1rio%20para%20meu%20pet.">Chamar no WhatsApp</a>
+<div class="info">
+<span><b>WhatsApp</b> (98) 99614-9533</span>
+<span><b>Instagram</b> <a href="https://www.instagram.com/nilsonpintobezerra">@nilsonpintobezerra</a></span>
+<span><b>Atendimento</b> Móvel 24h em São Luís</span>
+</div></div></section>
+
+<section class="cta-final"><div class="wrap">
+<h2>Onde seu pet estiver, o cuidado <em>chega até ele</em></h2>
+<p>Chama no WhatsApp e combina o atendimento do seu pet.</p>
+<a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20agendar%20um%20atendimento%20para%20meu%20pet.">Agendar agora</a>
+</div></section>
+
+<footer><div class="wrap foot-grid">
+<div><b>Dr. Nilson Bezerra</b>Médico veterinário. Agromund, atendimento veterinário móvel 24h em São Luís/MA.</div>
+<div><b>Navegação</b><a href="#atendimentos">Atendimentos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+<div><b>Contato</b><a href="https://wa.me/5598996149533">WhatsApp (98) 99614-9533</a><a href="https://www.instagram.com/nilsonpintobezerra">@nilsonpintobezerra</a><span>CRMV-MA 2769</span></div>
+</div></footer>
+
+<a class="float" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20veterin%C3%A1rio%20para%20meu%20pet." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+</body>
+</html>
