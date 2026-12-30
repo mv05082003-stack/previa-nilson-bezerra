@@ -36,12 +36,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(6,21,13,.92);backdrop-fi
 h1{font-size:clamp(38px,7.4vw,64px)}
 .hero p.lead{color:var(--muted);font-size:17.5px;margin:20px 0 28px;max-width:34em}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.pet-panel{border:1px solid var(--line);border-radius:999px 999px 22px 22px;overflow:hidden;background:linear-gradient(180deg,#14532d,#0a2013);padding:34px 26px 28px;text-align:center;position:relative}
-.pet-panel .paws{position:absolute;inset:0;width:100%;height:100%;opacity:.14;color:#bbf7d0}
-.pet-panel .pets{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;color:#dcfce7}
-.pet-panel .pets svg{width:46%;height:auto}
-.pet-panel .badge{position:relative;margin-top:18px;display:inline-block;background:rgba(6,21,13,.72);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:800;font-size:14px;color:var(--accent2)}
-.pet-panel p{position:relative;color:var(--muted);font-size:14.5px;margin-top:14px}
+.hero-photo{border:1px solid var(--line);border-radius:999px 999px 22px 22px;overflow:hidden;background:#e8f7ec;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-photo img{width:100%;height:auto;display:block}
 .faixa{border-block:1px solid var(--line);background:var(--bg2);padding:26px 0}
 .faixa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .faixa-item{display:flex;gap:12px;align-items:flex-start;min-width:0}
@@ -57,10 +53,9 @@ h1{font-size:clamp(38px,7.4vw,64px)}
 .urgencia{background:linear-gradient(135deg,#14532d,#0d2718);border-block:1px solid var(--line);text-align:center}
 .urgencia p{color:var(--muted);max-width:36em;margin:16px auto 26px}
 .sobre-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:center}
-.sobre-panel{border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,#14532d,#0a2013);padding:36px 28px;text-align:center;color:#dcfce7}
-.sobre-panel svg{width:120px;height:auto;margin-inline:auto;display:block}
-.sobre-panel b{font-family:'Fraunces',serif;font-size:26px;display:block;margin-top:14px;color:var(--text)}
-.sobre-panel span{color:var(--muted);font-size:14px}
+.sobre-foto{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#0a2013}
+.sobre-foto img{width:100%;height:auto;display:block;object-fit:contain}
+.sobre-foto figcaption{padding:13px 18px;font-size:13.5px;color:var(--muted);background:var(--bg2)}
 .sobre p{color:var(--muted);margin:18px 0}
 .checks{list-style:none;margin:0 0 28px;display:grid;gap:11px}
 .checks li{display:flex;gap:11px;align-items:flex-start;font-weight:600;font-size:15px}
@@ -89,7 +84,7 @@ footer b{color:var(--text);font-family:'Fraunces',serif;font-size:18px;display:b
 footer a{display:block;padding:3px 0}
 .float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45)}
 .float svg{width:30px;height:30px;fill:#fff}
-@media(max-width:820px){.hero-grid,.sobre-grid{grid-template-columns:minmax(0,1fr)}.pet-panel{max-width:400px;margin-inline:auto;width:100%}.cards{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}.foot-grid{grid-template-columns:minmax(0,1fr)}section{padding:54px 0}.hero{padding:40px 0 50px}}
+@media(max-width:820px){.hero-grid,.sobre-grid{grid-template-columns:minmax(0,1fr)}.hero-photo{max-width:400px;margin-inline:auto;width:100%}.cards{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}.foot-grid{grid-template-columns:minmax(0,1fr)}section{padding:54px 0}.hero{padding:40px 0 50px}}
 @media(max-width:560px){.faixa-grid{grid-template-columns:minmax(0,1fr);gap:16px}.brand b{font-size:16.5px}.brand span{font-size:10.5px}.hbar .btn{padding:9px 14px;font-size:13px}.hero-cta .btn{flex:1 1 auto;padding-inline:16px}}
 </style>
 </head>
@@ -108,15 +103,7 @@ footer a{display:block;padding:3px 0}
 <a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20atendimento%20veterin%C3%A1rio%20para%20meu%20pet.">Chamar no WhatsApp</a>
 <a class="btn ghost" href="#atendimentos">Conheça os atendimentos</a>
 </div></div>
-<div class="pet-panel" aria-hidden="true">
-<svg class="paws" viewBox="0 0 400 400" preserveAspectRatio="none"><g fill="currentColor"><ellipse cx="50" cy="60" rx="14" ry="18"/><ellipse cx="26" cy="38" rx="7" ry="10"/><ellipse cx="50" cy="30" rx="7" ry="10"/><ellipse cx="74" cy="38" rx="7" ry="10"/><ellipse cx="340" cy="120" rx="14" ry="18"/><ellipse cx="316" cy="98" rx="7" ry="10"/><ellipse cx="340" cy="90" rx="7" ry="10"/><ellipse cx="364" cy="98" rx="7" ry="10"/><ellipse cx="80" cy="320" rx="14" ry="18"/><ellipse cx="56" cy="298" rx="7" ry="10"/><ellipse cx="80" cy="290" rx="7" ry="10"/><ellipse cx="104" cy="298" rx="7" ry="10"/><ellipse cx="330" cy="330" rx="14" ry="18"/><ellipse cx="306" cy="308" rx="7" ry="10"/><ellipse cx="330" cy="300" rx="7" ry="10"/><ellipse cx="354" cy="308" rx="7" ry="10"/></g></svg>
-<div class="pets">
-<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34c-8-12-20-8-18 4 1 9 8 16 16 18"/><path d="M92 34c8-12 20-8 18 4-1 9-8 16-16 18"/><ellipse cx="60" cy="62" rx="34" ry="32"/><circle cx="47" cy="56" r="3.5" fill="currentColor"/><circle cx="73" cy="56" r="3.5" fill="currentColor"/><ellipse cx="60" cy="70" rx="8" ry="6"/><path d="M60 76v6M60 82c-3 5-10 5-13 1M60 82c3 5 10 5 13 1"/></svg>
-<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M34 44 28 18l24 14M86 44l6-26-24 14"/><ellipse cx="60" cy="66" rx="32" ry="29"/><circle cx="48" cy="62" r="3.5" fill="currentColor"/><circle cx="72" cy="62" r="3.5" fill="currentColor"/><path d="M56 74h8l-4 5Z"/><path d="M22 70H8M24 80l-13 5M98 70h14M96 80l13 5"/></svg>
-</div>
-<span class="badge">Agromund · disponível 24h</span>
-<p>Cão ou gato, o cuidado vai até onde o seu pet estiver.</p>
-</div>
+<div class="hero-photo"><img src="assets/foto.jpg" alt="Dr. Nilson Bezerra, médico veterinário, de pijama cirúrgico com estetoscópio"></div>
 </div></div>
 
 <div class="faixa"><div class="wrap faixa-grid">
@@ -145,11 +132,7 @@ footer a{display:block;padding:3px 0}
 </div></section>
 
 <section class="sobre" id="sobre"><div class="wrap sobre-grid">
-<div class="sobre-panel">
-<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="11"/><circle cx="60" cy="28" r="11"/><circle cx="88" cy="38" r="11"/><path d="M60 54c19 0 36 16 36 33 0 11-9 18-20 18-6 0-10-2-16-2s-10 2-16 2c-11 0-20-7-20-18 0-17 17-33 36-33Z"/></svg>
-<b>Agromund</b>
-<span>Atendimento veterinário · Dr. Nilson Bezerra · CRMV-MA 2769</span>
-</div>
+<figure class="sobre-foto"><img src="assets/arte2.jpg" alt="Arte do Dr. Nilson Bezerra com cães e gato, atendimento domiciliar veterinário"><figcaption>Dr. Nilson Bezerra · Agromund · CRMV-MA 2769</figcaption></figure>
 <div>
 <p class="label">Sobre</p>
 <h2>Cuidar do seu pet é a nossa <em>prioridade</em></h2>
@@ -158,6 +141,7 @@ footer a{display:block;padding:3px 0}
 <li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Disponível 24h, todos os dias e feriados</li>
 <li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Atendimento em qualquer local de São Luís</li>
 <li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Registro no CRMV-MA 2769</li>
+<li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Domingos, das 9h às 12h, na AgroVida, Parque Jair, São José de Ribamar</li>
 </ul>
 <a class="btn" href="https://wa.me/5598996149533?text=Ol%C3%A1%2C%20doutor.%20Quero%20agendar%20um%20atendimento%20para%20meu%20pet.">Agendar atendimento</a>
 </div></div></section>
@@ -176,7 +160,7 @@ footer a{display:block;padding:3px 0}
 <h2 style="text-align:center">Antes de <em>chamar</em></h2>
 <div class="faq">
 <details><summary>Você atende de madrugada?</summary><p>Sim. A Agromund está disponível 24h, de segunda a domingo e feriados. Chama no WhatsApp a qualquer hora.</p></details>
-<details><summary>Onde você atende?</summary><p>O atendimento é móvel, em qualquer local de São Luís. Manda sua localização pelo WhatsApp.</p></details>
+<details><summary>Onde você atende?</summary><p>O atendimento é móvel, em qualquer local de São Luís. Manda sua localização pelo WhatsApp. Aos domingos, das 9h às 12h, o atendimento é na AgroVida, na Av. Carlos Augusto, Parque Jair, em São José de Ribamar.</p></details>
 <details><summary>Você faz vacinação e exames?</summary><p>Sim, vacinação e exames fazem parte dos atendimentos, junto com consulta e atestado de saúde.</p></details>
 <details><summary>Como chamo em uma emergência?</summary><p>Manda mensagem no WhatsApp (98) 99614-9533 contando o que aconteceu com o seu pet.</p></details>
 </div></div></section>
@@ -190,6 +174,7 @@ footer a{display:block;padding:3px 0}
 <span><b>WhatsApp</b> (98) 99614-9533</span>
 <span><b>Instagram</b> <a href="https://www.instagram.com/nilsonpintobezerra">@nilsonpintobezerra</a></span>
 <span><b>Atendimento</b> Móvel 24h em São Luís</span>
+<span><b>Domingos</b> 9h às 12h na AgroVida, Parque Jair, São José de Ribamar</span>
 </div></div></section>
 
 <section class="cta-final"><div class="wrap">
